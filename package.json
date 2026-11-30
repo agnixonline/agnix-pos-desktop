@@ -1,6 +1,6 @@
 {
   "name": "agnix-pos-desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Agnix POS for Windows and Mac — the shop till that keeps selling when the light and network go off.",
   "main": "main.js",
   "scripts": {
@@ -50,7 +50,7 @@
         }
       ],
       "icon": "build/icon.ico",
-      "artifactName": "Agnix-POS-Setup-${version}.${ext}"
+      "artifactName": "Agnix-POS-Setup.${ext}"
     },
     "nsis": {
       "oneClick": false,

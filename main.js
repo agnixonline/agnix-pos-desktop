@@ -145,14 +145,14 @@ async function buildMenu() {
   const printerItems = [
     {
       label: 'Show the print window every time',
-      type: 'radio',
+      type: 'checkbox',
       checked: !current,
       click: () => { store.set('printer', ''); buildMenu(); },
     },
     { type: 'separator' },
     ...printers.map((p) => ({
       label: p.displayName || p.name,
-      type: 'radio',
+      type: 'checkbox',
       checked: current === p.name,
       click: () => { store.set('printer', p.name); buildMenu(); },
     })),

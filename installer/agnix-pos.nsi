@@ -14,7 +14,7 @@ RequestExecutionLevel user
   !define SRC "..\dist\win-unpacked"
 !endif
 !ifndef OUT
-  !define OUT "..\dist\Agnix-POS-Setup-${VERSION}.exe"
+  !define OUT "..\dist\Agnix-POS-Setup.exe"
 !endif
 
 Name "${APPNAME}"

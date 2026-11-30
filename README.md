@@ -16,7 +16,7 @@ What it adds over a browser tab:
 
 ## Build the Windows installer (Linux, no Wine needed)
     npx electron-builder --win --x64 --dir          # makes dist/win-unpacked
-    node scripts-seticon.mjs "dist/win-unpacked/Agnix POS.exe" build/icon.ico 1.0.0
-    cd installer && makensis -DVERSION=1.0.0 agnix-pos.nsi   # makes dist/Agnix-POS-Setup-1.0.0.exe
+    node scripts-seticon.mjs "dist/win-unpacked/Agnix POS.exe" build/icon.ico 1.0.1
+    cd installer && makensis -DVERSION=1.0.1 agnix-pos.nsi   # makes dist/Agnix-POS-Setup.exe
 
 On Windows you can just run: npx electron-builder --win --x64
