@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Agnix POS</title>
+<style>
+  html,body{height:100%;margin:0}
+  body{display:flex;align-items:center;justify-content:center;background:radial-gradient(900px 600px at 70% 20%,#2a2f45,#111827 60%,#0b0f1a);color:#fff;font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+  .box{max-width:520px;padding:40px;text-align:center}
+  h1{font-size:30px;margin:18px 0 8px}
+  p{color:#cbd5e1;margin:0 0 26px}
+  button{background:#f5a524;color:#111827;border:0;border-radius:999px;padding:14px 30px;font:700 17px system-ui,sans-serif;cursor:pointer}
+  button:hover{filter:brightness(1.05)}
+  .small{font-size:13px;color:#94a3b8;margin-top:22px}
+  .logo{width:72px;height:72px;border-radius:18px;background:#f5a524;display:inline-flex;align-items:center;justify-content:center;font:800 34px system-ui,sans-serif;color:#111827}
+</style>
+</head>
+<body>
+<div class="box">
+  <svg width="84" height="84" viewBox="0 0 512 512" aria-hidden="true"><rect width="512" height="512" rx="96" fill="#1f2937"/><path d="M256 92c-70 0-122 52-122 118 0 46 24 74 46 98 14 15 26 30 26 50v14h100v-14c0-20 12-35 26-50 22-24 46-52 46-98 0-66-52-118-122-118z" fill="#f5a524"/><rect x="206" y="390" width="100" height="22" rx="8" fill="#f5a524"/><rect x="220" y="422" width="72" height="22" rx="8" fill="#f5a524"/></svg>
+  <h1>No internet connection</h1>
+  <p>Agnix POS needs the internet the very first time it opens on this computer. After you sign in once, it keeps selling even when the network goes off.</p>
+  <button id="r">Try again</button>
+  <div class="small" id="s">Retrying automatically every 15 seconds…</div>
+</div>
+<script>
+  const retry = () => window.agnixDesktop ? window.agnixDesktop.retry() : location.reload();
+  document.getElementById('r').onclick = retry;
+  window.addEventListener('online', retry);
+  setInterval(retry, 15000);
+</script>
+</body>
+</html>
