@@ -1,0 +1,15 @@
+plugins { id 'com.android.application' }
+android {
+    namespace "com.agnixglobal.pos"
+    compileSdk 36
+    defaultConfig {
+        applicationId "com.agnixglobal.pos"
+        minSdk 24
+        targetSdk 35
+        versionCode 10
+        versionName "1.1.0"
+    }
+    buildTypes { release { minifyEnabled false } }
+    compileOptions { sourceCompatibility JavaVersion.VERSION_1_8; targetCompatibility JavaVersion.VERSION_1_8 }
+    lint { checkReleaseBuilds false; abortOnError false }
+}
